@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.16 — 2026-12-03
+- Detects 1-inch wireway (31.8 mm outer width, single slot row; holes on every other slot of that row, 200 mm keep/scrap threshold). 1-inch is unvalidated until a real 1-inch duct appears in a drawing. No change to 2/3/4-inch output.
+
 ## v1.0.15 — 2026-09-29
 - Panel layout now marks each piece's factory edge in green too (left for horizontal ducts, top for vertical), matching the cut sheet, so you can tell which end to install first without cross-referencing.
 
