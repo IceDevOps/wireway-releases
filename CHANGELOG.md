@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.18 — 2026-12-03
+- Fewest sticks always wins. Every piece still keeps a factory edge, unless keeping one would mean buying an extra stick; then extra pieces are cut from mid-stick (no factory edge) between the two factory-end pieces. Ties are broken by fewer mid-stick pieces, then fewer scrap offcuts, then the smallest leftover. Example: three ~21 in 2-inch runs now come from 1 stick instead of 2.
+
 ## v1.0.17 — 2026-12-03
 - Tested on the first real drawing with 1-inch wireway (measured 31.9 mm wide, single slot row). 1-inch ducts now draw with their measured 6.9 mm comb depth. Report wording: the 1-inch keep/scrap threshold is credited correctly, the hole line mentions the 1-inch single slot row, and single-stick cut sheets read '1 stick' instead of '1 sticks ... no two runs fit on one stick'. No change to any .scr output.
 
