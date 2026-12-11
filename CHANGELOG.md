@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.20 — 2026-12-11
+- The 3D view is now interactive: click Open 3D view and the panel opens in your web browser, where you can drag to orbit, right-drag to pan, scroll to zoom, and double-click a duct to focus on it. Buttons toggle stick colors (matching the cut sheet) and run labels. It works offline and needs no extra software -- Blender is now optional and only used for photo-quality stills.
+
 ## v1.0.19 — 2026-12-11
 - New 3D view tab: a photoreal render of the panel's wireway (real Panduit-style duct with slotted fingers, mounting slots and screws), built from the same plan as the cut sheet. Rendering uses Blender (free, blender.org); if Blender isn't installed, the tab explains how to get it and the rest of the app works as before. Renders take about 10 seconds per view with a graphics card.
 
