@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.21 — 2026-12-11
+- The 3D view now opens right inside the app: click the 3D view tab and the live model loads in place -- drag to orbit, right-drag to pan, scroll to zoom, double-click a duct to focus. Open in browser is still there as a button, and is used automatically if the built-in viewer can't start on a PC.
+
 ## v1.0.20 — 2026-12-11
 - The 3D view is now interactive: click Open 3D view and the panel opens in your web browser, where you can drag to orbit, right-drag to pan, scroll to zoom, and double-click a duct to focus on it. Buttons toggle stick colors (matching the cut sheet) and run labels. It works offline and needs no extra software -- Blender is now optional and only used for photo-quality stills.
 
