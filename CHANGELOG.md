@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.19 — 2026-12-11
+- New 3D view tab: a photoreal render of the panel's wireway (real Panduit-style duct with slotted fingers, mounting slots and screws), built from the same plan as the cut sheet. Rendering uses Blender (free, blender.org); if Blender isn't installed, the tab explains how to get it and the rest of the app works as before. Renders take about 10 seconds per view with a graphics card.
+
 ## v1.0.18 — 2026-12-03
 - Fewest sticks always wins. Every piece still keeps a factory edge, unless keeping one would mean buying an extra stick; then extra pieces are cut from mid-stick (no factory edge) between the two factory-end pieces. Ties are broken by fewer mid-stick pieces, then fewer scrap offcuts, then the smallest leftover. Example: three ~21 in 2-inch runs now come from 1 stick instead of 2.
 
